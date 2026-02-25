@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+          <meta charset="UTF-8">
+          <title>Home - Ecommerce</title>
+          <link rel="stylesheet" href="css/style.css">
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+          <nav>
+                    <div class="brand">Ecommerce</div>
+                    <ul class="nav-links">
+                              <li><a href="home.html">Home</a></li>
+                              <li><a href="cart.html">Cart <span id="cart-count">0</span></a></li>
+                              <li>Hi, <span id="user-name">User</span></li>
+                              <li id="logout-btn" style="cursor:pointer; color:red;">Logout</li>
+                    </ul>
+          </nav>
+
+          <div class="main-layout">
+                    <aside class="sidebar">
+                              <input type="text" id="search-input" placeholder="Search...">
+                              <h3>Categories</h3>
+                              <button class="cat-btn" data-category="all">All</button>
+                              <button class="cat-btn" data-category="school">School</button>
+                              <button class="cat-btn" data-category="makeup">Makeup</button>
+                              <button class="cat-btn" data-category="phones">Phones</button>
+                    </aside>
+
+                    <section class="content">
+                              <div class="slider">
+                                        <h2>Welcome to our Shop</h2>
+                              </div>
+                              <h2>Our Products</h2>
+                              <div class="products-grid">
+                              </div>
+                    </section>
+          </div>
+
+          <script type="module" src="js/main.js"></script>
+</body>
+
+</html>

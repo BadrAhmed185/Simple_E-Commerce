@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+          <meta charset="UTF-8">
+          <title>Cart Page</title>
+          <link rel="stylesheet" href="css/style.css">
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+          <nav>
+                    <ul class="nav-links" style="width: 100%; display: flex; justify-content: space-around;">
+                              <li><a href="home.html" style="color: purple;">Home</a></li>
+                              <li><a href="contact.html" style="color: purple;">contact</a></li>
+                              <li style="display: none;"><a href="cart.html"><i class="fas fa-shopping-cart"></i> <span
+                                                            id="cart-count">0</span></a></li>
+                              <li id="user-name" style="color: red;">User</li>
+                              <li id="logout-btn" style="cursor:pointer; color: purple;">logout</li>
+                    </ul>
+          </nav>
+
+          <div class="cart-container" style="max-width: 600px; margin: 40px auto; padding: 20px;">
+
+                    <div id="cart-items" style="display: flex; flex-direction: column; gap: 15px;">
+                    </div>
+
+                    <h3 style="margin-top: 30px; color: purple; text-decoration: underline;">Total Amount : <span
+                                        id="total-amount">0$</span></h3>
+
+                    <button id="buy-now-btn"
+                              style="background-color: #3f51b5; color: white; padding: 15px; border-radius: 8px; border: none; width: 100%; font-size: 20px; font-weight: bold; margin-top: 30px; cursor: pointer;">Buy
+                              Now</button>
+          </div>
+
+          <script type="module" src="js/main.js"></script>
+</body>
+
+</html>
